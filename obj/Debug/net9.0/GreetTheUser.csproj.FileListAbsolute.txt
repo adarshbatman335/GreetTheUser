@@ -1,0 +1,14 @@
+/Users/adarshdeosarkar/Desktop/GreetTheUser/bin/Debug/net9.0/GreetTheUser
+/Users/adarshdeosarkar/Desktop/GreetTheUser/bin/Debug/net9.0/GreetTheUser.deps.json
+/Users/adarshdeosarkar/Desktop/GreetTheUser/bin/Debug/net9.0/GreetTheUser.runtimeconfig.json
+/Users/adarshdeosarkar/Desktop/GreetTheUser/bin/Debug/net9.0/GreetTheUser.dll
+/Users/adarshdeosarkar/Desktop/GreetTheUser/bin/Debug/net9.0/GreetTheUser.pdb
+/Users/adarshdeosarkar/Desktop/GreetTheUser/obj/Debug/net9.0/GreetTheUser.GeneratedMSBuildEditorConfig.editorconfig
+/Users/adarshdeosarkar/Desktop/GreetTheUser/obj/Debug/net9.0/GreetTheUser.AssemblyInfoInputs.cache
+/Users/adarshdeosarkar/Desktop/GreetTheUser/obj/Debug/net9.0/GreetTheUser.AssemblyInfo.cs
+/Users/adarshdeosarkar/Desktop/GreetTheUser/obj/Debug/net9.0/GreetTheUser.csproj.CoreCompileInputs.cache
+/Users/adarshdeosarkar/Desktop/GreetTheUser/obj/Debug/net9.0/GreetTheUser.dll
+/Users/adarshdeosarkar/Desktop/GreetTheUser/obj/Debug/net9.0/refint/GreetTheUser.dll
+/Users/adarshdeosarkar/Desktop/GreetTheUser/obj/Debug/net9.0/GreetTheUser.pdb
+/Users/adarshdeosarkar/Desktop/GreetTheUser/obj/Debug/net9.0/GreetTheUser.genruntimeconfig.cache
+/Users/adarshdeosarkar/Desktop/GreetTheUser/obj/Debug/net9.0/ref/GreetTheUser.dll
